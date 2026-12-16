@@ -1,7 +1,0 @@
-{
-  "name": "maya-deploy",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Maya Deploy - API untuk mengirim zip/folder ke repositori GitHub (dipakai Maya Work Asisten).",
-  "engines": { "node": ">=18" }
-}
